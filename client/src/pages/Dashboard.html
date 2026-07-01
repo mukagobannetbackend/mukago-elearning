@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Mukago ELearning</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo mb-4">
+            <h2 class="text-white mb-0">MUKAGO</h2>
+            <p class="motto">Empowering Minds, Shaping Futures</p>
+        </div>
+        <nav>
+            <a href="#" class="nav-item active"><i class="fas fa-th-large me-3"></i> Dashboard</a>
+            <a href="#" class="nav-item"><i class="fas fa-calendar-alt me-3"></i> Timetable</a>
+            <a href="#" class="nav-item"><i class="fas fa-clock me-3"></i> Upcoming Lessons</a>
+            <a href="#" class="nav-item"><i class="fas fa-file-alt me-3"></i> Assignments</a>
+            <a href="#" class="nav-item"><i class="fas fa-bell me-3"></i> Notifications</a>
+            <a href="#" class="nav-item"><i class="fas fa-user-check me-3"></i> Attendance</a>
+            <a href="#" class="nav-item"><i class="fas fa-chart-line me-3"></i> Academic Progress</a>
+        </nav>
+    </div>
+
+    <div class="navbar">
+        <div class="search-bar flex-grow-1">
+            <input type="text" class="form-control bg-dark text-white border-secondary w-50" placeholder="Search subjects, topics...">
+        </div>
+        <div class="nav-actions d-flex align-items-center">
+            <a href="#" class="text-muted me-4 text-decoration-none">Personal Teacher</a>
+            <a href="#" class="text-muted me-4 text-decoration-none">Chat</a>
+            <a href="#" class="text-muted me-4 text-decoration-none">Discussion</a>
+            <div class="user-profile d-flex align-items-center ms-4">
+                <img src="https://ui-avatars.com/api/?name=Student+User&background=58a6ff&color=fff" class="rounded-circle" width="35">
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-container">
+        <div class="row mb-5">
+            <div class="col-12">
+                <h1 class="fw-bold mb-1">Welcome back, Student!</h1>
+                <p class="text-secondary">Here's what's happening in your Senior Four classes today.</p>
+            </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-3">
+                <div class="card">
+                    <h6 class="text-secondary mb-3">Study Hours</h6>
+                    <h2 class="fw-bold">24.5h</h2>
+                    <p class="text-success small mb-0"><i class="fas fa-arrow-up"></i> 12% from last week</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <h6 class="text-secondary mb-3">Assignments Due</h6>
+                    <h2 class="fw-bold">4</h2>
+                    <p class="text-warning small mb-0">2 due by tomorrow</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <h6 class="text-secondary mb-3">Average Score</h6>
+                    <h2 class="fw-bold">78%</h2>
+                    <p class="text-info small mb-0">Top 10% in Biology</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <h6 class="text-secondary mb-3">Attendance</h6>
+                    <h2 class="fw-bold">96%</h2>
+                    <p class="text-muted small mb-0">Consistent performance</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-8">
+                <div class="card mb-4">
+                    <h5 class="fw-bold mb-4">Learning Progress</h5>
+                    <canvas id="progressChart" height="200"></canvas>
+                </div>
+                <div class="card">
+                    <h5 class="fw-bold mb-4">Upcoming Live Classes</h5>
+                    <div class="list-group">
+                        <div class="d-flex justify-content-between align-items-center mb-3 p-3 bg-dark rounded">
+                            <div>
+                                <h6 class="mb-1">Advanced Physics: Quantum Mechanics</h6>
+                                <p class="text-muted small mb-0">Teacher: Mr. Mukasa | 10:00 AM - 11:30 AM</p>
+                            </div>
+                            <button class="btn-primary">Join Now</button>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center p-3 bg-dark rounded">
+                            <div>
+                                <h6 class="mb-1">Mathematics: Integration Techniques</h6>
+                                <p class="text-muted small mb-0">Teacher: Ms. Nambi | 02:00 PM - 03:30 PM</p>
+                            </div>
+                            <button class="btn-primary opacity-50">Set Reminder</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <h5 class="fw-bold mb-4">My Subjects</h5>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="subject-badge">Mathematics</span>
+                        <span class="subject-badge">English</span>
+                        <span class="subject-badge">Biology</span>
+                        <span class="subject-badge">Chemistry</span>
+                        <span class="subject-badge">Physics</span>
+                        <span class="subject-badge">Geography</span>
+                        <span class="subject-badge">History</span>
+                        <span class="subject-badge">ICT</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h5 class="fw-bold mb-4">Recent Notifications</h5>
+                    <div class="small">
+                        <div class="mb-3">
+                            <p class="mb-1">New quiz available in <strong>Chemistry</strong></p>
+                            <span class="text-muted">2 hours ago</span>
+                        </div>
+                        <div class="mb-3">
+                            <p class="mb-1">Teacher Mukasa uploaded new <strong>Physics</strong> notes</p>
+                            <span class="text-muted">5 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('progressChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                datasets: [{
+                    label: 'Study Hours',
+                    data: [4, 6, 3, 7, 5, 8, 4],
+                    borderColor: '#58a6ff',
+                    tension: 0.4,
+                    fill: true,
+                    backgroundColor: 'rgba(88, 166, 255, 0.1)'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: { legend: { display: false } },
+                scales: {
+                    y: { grid: { color: '#30363d' }, ticks: { color: '#8b949e' } },
+                    x: { grid: { color: '#30363d' }, ticks: { color: '#8b949e' } }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
